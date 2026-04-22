@@ -82,11 +82,3 @@ uvicorn app.api:app --reload
 - **Interface Compatibility**: The custom `AIAgent` implementation provides a stable, dependency-free interface for Hermes agents while maintaining full compatibility with the Hermes "Closed Loop" philosophy.
 
 ---
-
-## 📝 Submission Metadata
-
-- **APIFY tokens used**: Included in `.env` for review.
-- **Repository**: [https://github.com/tolokaexpert-tech/crowdwisdom.git](https://github.com/tolokaexpert-tech/crowdwisdom.git)
-- **Demo Video**: [Watch Demo](https://drive.google.com/file/d/1BOSd1hWjcdLOPRrSMeuKwEDS-XiEcMHE/view?usp=sharing)
-
-Developed using **Antigravity AI Coding Assistant** as part of the CrowdWisdomTrading assessment.
